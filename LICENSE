@@ -1,7 +1,7 @@
 CUEKIT – ENDNUTZER-LIZENZVERTRAG (EULA)
 Stand: 28. September 2026
 
-Copyright © 2026 SushiFlux Develop. Alle Rechte vorbehalten.
+Copyright © 2026 SushiFlux. Alle Rechte vorbehalten.
 
 (English version below.)
 
@@ -12,7 +12,7 @@ Copyright © 2026 SushiFlux Develop. Alle Rechte vorbehalten.
    unter der MIT-Lizenz (siehe „plugins/LICENSE“).
 
 2. Nutzungsrecht
-   SushiFlux Develop räumt dir ein einfaches, nicht übertragbares, unentgeltliches Recht ein, die
+   SushiFlux räumt dir ein einfaches, nicht übertragbares, unentgeltliches Recht ein, die
    Software privat und geschäftlich zu installieren und zu nutzen – auf beliebig vielen eigenen
    Geräten.
 
@@ -34,7 +34,7 @@ Copyright © 2026 SushiFlux Develop. Alle Rechte vorbehalten.
    auch kostenpflichtig – veröffentlicht werden.
 
 5. Marken
-   „CueKit“ und das CueKit-Logo sind Kennzeichen von SushiFlux Develop. Diese Lizenz gewährt keine
+   „CueKit“ und das CueKit-Logo sind Kennzeichen von SushiFlux. Diese Lizenz gewährt keine
    Rechte daran.
 
 6. Drittanbieter-Komponenten
@@ -44,7 +44,7 @@ Copyright © 2026 SushiFlux Develop. Alle Rechte vorbehalten.
 
 7. Gewährleistung und Haftung
    Die Software wird unentgeltlich überlassen. Die Haftung richtet sich nach den gesetzlichen
-   Vorschriften für Schenkungen (§§ 521, 523, 524 BGB); SushiFlux Develop haftet danach nur für
+   Vorschriften für Schenkungen (§§ 521, 523, 524 BGB); SushiFlux haftet danach nur für
    Vorsatz und grobe Fahrlässigkeit sowie für arglistig verschwiegene Mängel. Die Haftung nach
    dem Produkthaftungsgesetz und für Schäden aus der Verletzung des Lebens, des Körpers oder der
    Gesundheit bleibt unberührt.
@@ -63,13 +63,13 @@ Copyright © 2026 SushiFlux Develop. Alle Rechte vorbehalten.
 CUEKIT – END USER LICENSE AGREEMENT (EULA)
 Version: 28 September 2026
 
-Copyright © 2026 SushiFlux Develop. All rights reserved.
+Copyright © 2026 SushiFlux. All rights reserved.
 
 1. Scope – This license applies to the software "CueKit" (application, service, user interface,
    installer and related files, the "Software"). The plugin SDK in "plugins/" and the plugin
    protocol documentation ("docs/PLUGIN_PROTOCOL.md") are excluded and licensed under the MIT
    License (see "plugins/LICENSE").
-2. Grant – SushiFlux Develop grants you a non-exclusive, non-transferable, free-of-charge right
+2. Grant – SushiFlux grants you a non-exclusive, non-transferable, free-of-charge right
    to install and use the Software for private and commercial purposes on any number of your
    own devices.
 3. Restrictions – To the extent permitted by law, you may not (a) decompile, disassemble or
@@ -80,7 +80,7 @@ Copyright © 2026 SushiFlux Develop. All rights reserved.
    official installer is permitted.
 4. Plugins – Plugins that communicate with the Software solely through the published plugin
    protocol are independent works of their authors and may be released under any license.
-5. Trademarks – "CueKit" and the CueKit logo are marks of SushiFlux Develop; no rights are granted.
+5. Trademarks – "CueKit" and the CueKit logo are marks of SushiFlux; no rights are granted.
 6. Third-party components – The Software contains open-source components that are governed
    solely by their own licenses (see "THIRD-PARTY-NOTICES.md" or, in the app, Settings > About >
    Third-party licenses).

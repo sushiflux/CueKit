@@ -70,4 +70,4 @@ Oberfläche), erste offizielle Plugins (Photoshop, Lightroom, DaVinci Resolve), 
 
 ---
 
-© 2026 SushiFlux Develop
+© 2026 SushiFlux

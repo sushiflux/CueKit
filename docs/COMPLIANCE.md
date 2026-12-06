@@ -1,6 +1,6 @@
 # Compliance-Checkliste (Lizenz, CRA, Datenschutz)
 
-Arbeitsliste für SushiFlux Develop. **Keine Rechtsberatung** – die mit ⚖️ markierten Punkte vor
+Arbeitsliste für SushiFlux. **Keine Rechtsberatung** – die mit ⚖️ markierten Punkte vor
 dem ersten öffentlichen Release von einer Anwältin/einem Anwalt prüfen lassen.
 
 ## 1. Lizenzmodell
@@ -30,7 +30,7 @@ nutzbar, um auf eine Integration hinzuweisen, nicht für eigenes Marketing/Brand
 Gilt für „Produkte mit digitalen Elementen“, die im Rahmen einer **Geschäftstätigkeit** auf dem
 EU-Markt bereitgestellt werden – **auch kostenlos**. Die Ausnahme für freie Open-Source-Software
 greift für CueKit als Closed Source **nicht**. ⚖️ Klären, ob die Bereitstellung durch
-SushiFlux Develop als Geschäftstätigkeit gilt (sehr wahrscheinlich ja, sobald ein Unternehmen
+SushiFlux als Geschäftstätigkeit gilt (sehr wahrscheinlich ja, sobald ein Unternehmen
 dahintersteht).
 
 Zeitplan:

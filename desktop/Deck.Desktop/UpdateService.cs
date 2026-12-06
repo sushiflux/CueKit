@@ -11,7 +11,7 @@ namespace Deck.Desktop;
 internal sealed class UpdateService
 {
     /// <summary>Platzhalter, bis ein oeffentliches Release-Repository existiert (siehe docs/DISTRIBUTION.md).</summary>
-    public const string DefaultFeedUrl = "https://github.com/SushiFlux-Develop/cuekit-releases";
+    public const string DefaultFeedUrl = "https://github.com/sushiflux/cuekit-releases";
 
     private readonly UpdateManager _manager;
 

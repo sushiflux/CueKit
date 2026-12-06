@@ -6,7 +6,7 @@
 #
 # Das Repository ist privat: ein Release hier ist NICHT anonym abrufbar. Fuer echte Nutzer (Auto-Update, winget,
 # Download-Seite) wird ein Release zusaetzlich in ein separates OEFFENTLICHES Release-Repository gespiegelt - sobald
-# die Repository-Variable RELEASES_REPO (z.B. "SushiFlux-Develop/cuekit-releases") und das Secret RELEASES_REPO_TOKEN
+# die Repository-Variable RELEASES_REPO (z.B. "sushiflux/cuekit-releases") und das Secret RELEASES_REPO_TOKEN
 # (fein abgestufter Token, nur "Contents: write" auf genau diesem Repo) gesetzt sind. Details: docs/DISTRIBUTION.md.
 name: Release (Windows)
 

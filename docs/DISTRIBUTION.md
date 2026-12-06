@@ -32,7 +32,7 @@ kommen über einen Store bzw. Paketmanager.
 | **EXE-Download (GitHub Release) mit Anleitung** | Nein, wird erklärt | 0 € | gering | Anleitung „Weitere Informationen → Trotzdem ausführen“, SHA-256-Prüfsumme angeben |
 | **winget** (Windows-Paketmanager) | In der Praxis meist ja | 0 € | gering | Manifest im öffentlichen `winget-pkgs`-Repo; braucht öffentlich erreichbare Installer-URL (z.B. GitHub Release) |
 | **Microsoft Store (MSIX)** | Ja, Microsoft signiert | einmalige Entwickler-Registrierung, klein (privat günstiger als Firma) | mittel | MSIX-Paket, Store-Prüfung; Vollvertrauens-App nötig (Programme starten, Herunterfahren, LAN-Server) – Begründung nötig, **vorher mit Testpaket klären** |
-| **Azure „Trusted Signing“** | Ja, aber Ruf baut sich auf | wenige Euro/Monat | mittel | Ob SushiFlux Develop die Voraussetzungen erfüllt, ist offen |
+| **Azure „Trusted Signing“** | Ja, aber Ruf baut sich auf | wenige Euro/Monat | mittel | Ob SushiFlux die Voraussetzungen erfüllt, ist offen |
 | **Klassisches Code-Signing-Zertifikat** | Signatur ja, Ruf erst mit der Zeit | ca. 100–300 €/Jahr | mittel | Signiert werden müssen Installer **und** enthaltene EXE |
 | **Selbst signiert** | Nein | 0 € | – | Hilft nicht, Windows vertraut dem Zertifikat nicht |
 | **Datei bei Microsoft einreichen** | Nur Fehlalarme | 0 € | gering | https://www.microsoft.com/wdsi/filesubmission – ersetzt keine Signatur |
@@ -68,7 +68,7 @@ fiel die Wahl auf **Velopack**:
 
 ### Update-Feed und privates Repository
 
-Das GitHub-Repository `SushiFlux-Develop/cuekit` ist **privat** (Closed Source). Ein privates Repo kann seine
+Das GitHub-Repository `sushiflux/CueKit` ist **privat** (Closed Source). Ein privates Repo kann seine
 Releases **nicht anonym** ausliefern – weder an die Auto-Update-Funktion der App noch an Download-Seite oder winget.
 Optionen:
 
@@ -77,7 +77,7 @@ Optionen:
 2. Eigene Webseite/Speicher als Update-Feed (statische Dateien).
 3. Repo öffentlich machen – widerspricht Closed Source.
 
-Die App liest die Feed-Adresse aus `Deck:UpdateFeedUrl` (Standard: `https://github.com/SushiFlux-Develop/cuekit-releases`,
+Die App liest die Feed-Adresse aus `Deck:UpdateFeedUrl` (Standard: `https://github.com/sushiflux/cuekit-releases`,
 ein Platzhalter, solange das Repo nicht existiert – ohne erreichbaren Feed passiert schlicht nichts).
 
 ## Fahrplan Desktop-App

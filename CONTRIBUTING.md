@@ -19,7 +19,7 @@ veröffentlichen, auch kostenpflichtig.
 
 ## Name und Logo
 
-„CueKit“ und das CueKit-Logo sind Kennzeichen von SushiFlux Develop. Plugins dürfen angeben, dass
+„CueKit“ und das CueKit-Logo sind Kennzeichen von SushiFlux. Plugins dürfen angeben, dass
 sie „für CueKit“ sind, aber nicht den Eindruck erwecken, ein offizielles Produkt zu sein.
 
 ## Sicherheitslücken
@@ -28,4 +28,4 @@ Bitte vertraulich melden – siehe [SECURITY.md](SECURITY.md).
 
 ---
 
-© 2026 SushiFlux Develop
+© 2026 SushiFlux
